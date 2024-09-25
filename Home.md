@@ -1,1 +1,1 @@
-Welcome to the SchlumpfSoftControls wiki!
+Willkommen im SchlumpfSoftControls wiki!
